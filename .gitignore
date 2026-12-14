@@ -1,0 +1,7 @@
+# Generated data & downloaded papers (keep repo clean)
+latest_*.json
+seen_ids.json
+papers/
+__pycache__/
+*.pyc
+.DS_Store
