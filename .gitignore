@@ -1,5 +1,6 @@
 # Generated data & downloaded papers (keep repo clean)
 latest_*.json
+latest_*.md
 seen_ids.json
 papers/
 __pycache__/

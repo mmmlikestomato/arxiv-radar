@@ -1,6 +1,10 @@
 {
   "embodied": {
     "description": "Embodied AI, World Models & VLA Robotics (具身智能与世界模型)",
+    "sources": [
+      "arxiv",
+      "openalex"
+    ],
     "query": "\"world model\" OR \"vision-language-action\" OR \"embodied agent\"",
     "category": "cs.RO,cs.CV,cs.AI",
     "days": 14,
@@ -26,6 +30,10 @@
   },
   "agents": {
     "description": "AI Agents, Coding Agents, Tool Use & Memory (AI Agent与自主编程)",
+    "sources": [
+      "arxiv",
+      "openalex"
+    ],
     "query": "\"coding agent\" OR \"computer use\" OR \"agent memory\" OR \"tool use\"",
     "category": "cs.AI,cs.SE,cs.CL",
     "days": 14,
@@ -46,8 +54,74 @@
       "drug discovery"
     ]
   },
+  "phased-array": {
+    "description": "Phased Array Antennas & Beamforming (相控阵天线与波束成形)",
+    "sources": [
+      "arxiv",
+      "openalex"
+    ],
+    "query": "(\"phased array\" OR \"phased-array\") AND (antenna OR beamforming OR \"beam steering\")",
+    "category": null,
+    "days": 30,
+    "limit": 10,
+    "boost_terms": [
+      "phased array",
+      "phased-array",
+      "antenna",
+      "beamforming",
+      "beam steering",
+      "mmwave",
+      "terahertz",
+      "metasurface",
+      "mimo",
+      "transceiver"
+    ],
+    "exclude_terms": [
+      "ultrasound",
+      "ultrasonic",
+      "acoustic",
+      "sonar",
+      "seismic",
+      "medical",
+      "weld"
+    ]
+  },
+  "vlc": {
+    "description": "Visible Light Communication & LiFi (可见光通信)",
+    "sources": [
+      "arxiv",
+      "openalex"
+    ],
+    "query": "\"visible light communication\" OR \"visible light communications\" OR \"LiFi\" OR \"optical camera communication\"",
+    "category": null,
+    "days": 60,
+    "limit": 10,
+    "boost_terms": [
+      "visible light communication",
+      "vlc",
+      "lifi",
+      "led",
+      "micro-led",
+      "optical wireless",
+      "photodiode",
+      "ofdm",
+      "ris",
+      "positioning",
+      "modulation",
+      "beamforming"
+    ],
+    "exclude_terms": [
+      "ultrasound",
+      "acoustic",
+      "medical",
+      "astronomy"
+    ]
+  },
   "edge-llm": {
     "description": "On-Device Small Models & Inference Acceleration (端侧小模型与推理加速)",
+    "sources": [
+      "arxiv"
+    ],
     "query": "\"speculative decoding\" OR \"quantization\" OR \"small language model\"",
     "category": "cs.LG,cs.CL,cs.AR",
     "days": 14,
