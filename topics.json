@@ -1,0 +1,67 @@
+{
+  "embodied": {
+    "description": "Embodied AI, World Models & VLA Robotics (具身智能与世界模型)",
+    "query": "\"world model\" OR \"vision-language-action\" OR \"embodied agent\"",
+    "category": "cs.RO,cs.CV,cs.AI",
+    "days": 14,
+    "limit": 10,
+    "boost_terms": [
+      "world model",
+      "vision-language-action",
+      "vla",
+      "robot",
+      "manipulation",
+      "humanoid",
+      "embodied",
+      "closed-loop",
+      "policy"
+    ],
+    "exclude_terms": [
+      "dashcam",
+      "odometry",
+      "autonomous driving",
+      "medical",
+      "radiology"
+    ]
+  },
+  "agents": {
+    "description": "AI Agents, Coding Agents, Tool Use & Memory (AI Agent与自主编程)",
+    "query": "\"coding agent\" OR \"computer use\" OR \"agent memory\" OR \"tool use\"",
+    "category": "cs.AI,cs.SE,cs.CL",
+    "days": 14,
+    "limit": 10,
+    "boost_terms": [
+      "agent",
+      "coding",
+      "memory",
+      "tool",
+      "mcp",
+      "workflow",
+      "computer use",
+      "benchmark"
+    ],
+    "exclude_terms": [
+      "clinical",
+      "radiology",
+      "drug discovery"
+    ]
+  },
+  "edge-llm": {
+    "description": "On-Device Small Models & Inference Acceleration (端侧小模型与推理加速)",
+    "query": "\"speculative decoding\" OR \"quantization\" OR \"small language model\"",
+    "category": "cs.LG,cs.CL,cs.AR",
+    "days": 14,
+    "limit": 10,
+    "boost_terms": [
+      "quantization",
+      "speculative",
+      "on-device",
+      "edge",
+      "inference",
+      "kv cache",
+      "latency",
+      "apple"
+    ],
+    "exclude_terms": []
+  }
+}
